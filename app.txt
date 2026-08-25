@@ -1,0 +1,8 @@
+version 1. 0 test git reset 
+
+tao commit 2 lan xem dc ko nha 
+
+tao commit 2 lan xem dc ko nha 
+
+
+tao lm lai reset khi da push code lan nua nha 
